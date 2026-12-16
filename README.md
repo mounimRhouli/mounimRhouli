@@ -1,76 +1,94 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=2E75B6&center=true&vCenter=true&width=750&lines=Mohamed+Mounim+Rhouli;AI+Engineer;RAG+%7C+LLMs+%7C+AI+Agents+%7C+Data)](https://git.io/typing-svg)
+# Mohamed Mounim Rhouli
+
+### AI Engineer — RAG · LLMs · AI Agents · Data
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E75B6&center=true&vCenter=true&width=750&lines=Building+generative+AI+applications;RAG+systems+%26+multi-agent+architectures;LLM+fine-tuning+%26+evaluation;Data+pipelines+that+ship)](https://git.io/typing-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mounim-rhouli-b41808245/)
+[![Email](https://img.shields.io/badge/Email-mohamedmounimrhouli%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedmounimrhouli@gmail.com)
+[![CV](https://img.shields.io/badge/CV-Download%20PDF-2E75B6?style=for-the-badge&logo=readthedocs&logoColor=white)](CV_rhouli_mohamed_mounim_eng.pdf)
+[![GitHub](https://img.shields.io/badge/GitHub-mounimRhouli-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mounimRhouli)
+
+📍 Morocco · 🎓 Final-year AI Engineering student, ENIAD Berkane
 
 </div>
 
-## 🚀 About Me
+---
 
-🎓 **AI Engineering student** (final year) at **ENIAD** — National School of Artificial Intelligence and Digital Technology, Berkane, Morocco.
-💡 **AI Engineer focused on Generative AI: RAG systems, LLM fine-tuning, AI agents and data pipelines.**
-📫 **mohamedmounimrhouli@gmail.com**
+## About
 
-- 🔭 I build and evaluate **generative AI applications** — retrieval-augmented generation, multi-agent systems and LLM-powered APIs — applied to practical business problems
-- 🧠 Model adaptation: **fine-tuning (QLoRA), RAG, agents, LangChain / LangGraph, evaluation**
-- ⚙️ Engineering: **Python, FastAPI, Docker, Kubernetes, Kafka, Airflow, cloud (AWS)**
-- 🎯 Goal: **ship useful, reliable AI systems**
-- 🏆 Pitch Challenge winner, ENIAD Business Forum (Smart Melk) · NazahaThon finalist team (TAGHRA, selected from 122 teams)
+AI engineering student experienced in building and evaluating **generative AI applications, retrieval-augmented generation (RAG) systems, and AI agents**. I apply model adaptation, backend development, and cloud technologies to practical business problems — from data pipelines and LLM fine-tuning to multi-agent architectures deployed with Docker and Kubernetes.
+
+| Focus area | What I do |
+|---|---|
+| 🔍 **RAG & LLM systems** | Hybrid retrieval, reranking, GraphRAG, grounded generation with citations |
+| 🤖 **AI agents** | Multi-agent orchestration with LangChain / LangGraph, tool use, evaluation |
+| 🧠 **Model adaptation** | LLM fine-tuning with QLoRA, quantization, prompt engineering & evaluation |
+| 📊 **Data engineering** | ETL/ELT pipelines with Airflow, Kafka, PySpark; analytics-ready data |
+
+🏆 Pitch Challenge winner at the ENIAD Business Forum (Smart Melk) · NazahaThon finalist team — TAGHRA, selected from 122 teams
 
 ---
 
-## 🌟 Featured Projects — RAG, Agents, LLMs & Data
+## Featured Projects
 
 ### 🔍 RAG & LLM Systems
 
 | Project | Description | Stack |
 |---|---|---|
-| [RAG-Enterprise-Search](https://github.com/mounimRhouli/RAG-Enterprise-Search) | Enterprise RAG chatbot API: document ingestion, hybrid keyword + semantic retrieval with reranking, grounded answers from a local LLM | Python, FastAPI, ChromaDB, Sentence Transformers, llama-cpp |
-| [eu-regulatory-graphrag](https://github.com/mounimRhouli/eu-regulatory-graphrag) | GraphRAG system for exploring EU regulations with hybrid retrieval, knowledge graphs and source citations | Python, GraphRAG, Knowledge Graphs |
-| [langchain-pdf-rag](https://github.com/mounimRhouli/langchain-pdf-rag) | Upload PDF documents and ask questions about their content | Python, LangChain, Streamlit |
-| [LLM-Medical-Fine-tuning](https://github.com/mounimRhouli/LLM-Medical-Fine-tuning) | Fine-tuned LLaMA-3-8B on PubMedQA for medical question answering | QLoRA, 4-bit quantization, DeepSpeed ZeRO-3 |
+| [RAG-Enterprise-Search](https://github.com/mounimRhouli/RAG-Enterprise-Search) | Enterprise RAG chatbot API: document ingestion, hybrid keyword + semantic retrieval with reranking, grounded answers from a local LLM | FastAPI · ChromaDB · Sentence Transformers |
+| [eu-regulatory-graphrag](https://github.com/mounimRhouli/eu-regulatory-graphrag) | GraphRAG system for exploring EU regulations with hybrid retrieval, knowledge graphs and source citations | GraphRAG · Knowledge Graphs |
+| [langchain-pdf-rag](https://github.com/mounimRhouli/langchain-pdf-rag) | Upload PDF documents and ask questions about their content | LangChain · Streamlit |
+| [LLM-Medical-Fine-tuning](https://github.com/mounimRhouli/LLM-Medical-Fine-tuning) | Fine-tuned LLaMA-3-8B on PubMedQA for medical question answering | QLoRA · 4-bit quantization · DeepSpeed ZeRO-3 |
 
 ### 🤖 AI Agents & Multi-Agent Systems
 
 | Project | Description | Stack |
 |---|---|---|
-| [travel-agent](https://github.com/mounimRhouli/travel-agent) | LangGraph-powered RAG agent fetching flight and hotel information with GPT-3.5-Turbo | Python, LangGraph, RAG, SerpApi |
-| [decs-morocco-healthcare-mas](https://github.com/mounimRhouli/decs-morocco-healthcare-mas) | AI-powered multi-agent system for real-time emergency healthcare coordination with decentralized decision-making | Multi-Agent Systems |
-| [meta_agent_project](https://github.com/mounimRhouli/meta_agent_project) | Hierarchical multi-agent simulation (Company → Teams → Employees) with dynamic behavior and aggregation, built as a GSoC prototype | Python, Mesa |
-| [Risk-Assessment-Agent](https://github.com/mounimRhouli/Risk-Assessment-Agent) | AI agent for risk assessment | Python, LLM Agents |
+| [travel-agent](https://github.com/mounimRhouli/travel-agent) | LangGraph-powered RAG agent fetching flight and hotel information | LangGraph · RAG · GPT-3.5-Turbo |
+| [decs-morocco-healthcare-mas](https://github.com/mounimRhouli/decs-morocco-healthcare-mas) | Multi-agent system for real-time emergency healthcare coordination with decentralized decision-making | Multi-Agent Systems |
+| [meta_agent_project](https://github.com/mounimRhouli/meta_agent_project) | Hierarchical multi-agent simulation (Company → Teams → Employees), GSoC prototype | Mesa · Python |
+| [Risk-Assessment-Agent](https://github.com/mounimRhouli/Risk-Assessment-Agent) | AI agent for risk assessment | LLM Agents · Python |
+
+> **Smart Shopper** — Kafka-based multi-agent shopping assistant searching up to 14 Moroccan marketplaces in parallel from Darija/French/English requests via Telegram, with entity recognition, fraud checks and a 100-point offer-scoring system. *Python · Kafka · MongoDB · Redis · Docker · Kubernetes*
 
 ### 📊 Data Engineering & ML
 
 | Project | Description | Stack |
 |---|---|---|
-| [customer-transaction-data-pipeline](https://github.com/mounimRhouli/customer-transaction-data-pipeline) | End-to-end data pipeline processing customer transactions and generating analytics | Apache Airflow, PySpark, Docker, PostgreSQL |
-| [tabular-ml-pipeline](https://github.com/mounimRhouli/tabular-ml-pipeline) | Machine learning pipeline for tabular data | Python, scikit-learn |
-| [ETL-Analytics-Project](https://github.com/mounimRhouli/ETL-Analytics-Project) | Automated ETL pipeline with KNN + GridSearchCV, recommendations, visualizations and logging | Python, ETL, scikit-learn |
-
-> 💡 Also built (from my CV): **Smart Shopper**, a Kafka-based multi-agent shopping assistant searching up to 14 Moroccan marketplaces in parallel from Darija/French/English requests via Telegram, with entity recognition, fraud checks and a 100-point offer-scoring system *(Python, Kafka, MongoDB, Redis, Docker, Kubernetes)*.
+| [customer-transaction-data-pipeline](https://github.com/mounimRhouli/customer-transaction-data-pipeline) | End-to-end data pipeline processing customer transactions and generating analytics | Airflow · PySpark · Docker · PostgreSQL |
+| [tabular-ml-pipeline](https://github.com/mounimRhouli/tabular-ml-pipeline) | Machine learning pipeline for tabular data | Python · scikit-learn |
+| [ETL-Analytics-Project](https://github.com/mounimRhouli/ETL-Analytics-Project) | Automated ETL pipeline with model tuning, recommendations and visualizations | ETL · KNN · GridSearchCV |
 
 ---
 
-## 💼 Experience
+## Experience
 
-- **Shamsiyah** — AI & Data Product Engineer Intern, Casablanca: automated the FusionSolar data pipeline (4h manual → ~20 min per run); designed an AI workflow for incident investigation (site data querying, document retrieval, draft findings for operator review)
-- **Holokia** — AI Engineer Intern: AI assessment platform benchmarking organizational maturity across 5 areas; chatbot capabilities, LLM orchestration and prompt evaluation
-- **Polytechnic School of Engineering** — Software Engineer Intern, Fes: attendance platform for students, teachers and administrators
-- **SEHI** — Web & Data Developer Intern, Casablanca: end-to-end contract management platform (extraction, classification, monitoring, renewal)
+| Role | Organization | Highlights |
+|---|---|---|
+| AI & Data Product Engineer Intern | **Shamsiyah**, Casablanca | Automated the FusionSolar data pipeline (4h manual → ~20 min/run); AI incident-investigation workflow |
+| AI Engineer Intern | **Holokia** | AI assessment platform benchmarking organizational maturity across 5 areas; chatbot, LLM orchestration, prompt evaluation |
+| Software Engineer Intern | **Polytechnic School of Engineering**, Fes | Attendance platform for students, teachers and administrators |
+| Web & Data Developer Intern | **SEHI**, Casablanca | Contract management platform: extraction, classification, monitoring, renewal |
 
 ---
 
-## 🛠️ Skills
+## Tech Stack
 
-### 🤖 Generative AI, RAG & Agents
+**Generative AI & Agents**
+
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![RAG](https://img.shields.io/badge/RAG-2E75B6?style=for-the-badge&logoColor=white)
-![Fine-tuning / QLoRA](https://img.shields.io/badge/Fine--tuning%20%2F%20QLoRA-FF6F00?style=for-the-badge&logoColor=white)
+![QLoRA](https://img.shields.io/badge/Fine--tuning%20%2F%20QLoRA-FF6F00?style=for-the-badge&logoColor=white)
 
-### 🧠 Machine Learning & Deep Learning
+**Machine Learning & Deep Learning**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -78,7 +96,8 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-### ⚙️ Backend, Data & Cloud
+**Backend, Data & Cloud**
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -95,17 +114,17 @@
 
 ---
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
-- **ENIAD, Berkane** — Engineering Degree in Artificial Intelligence (final year, 2024–2027)
-- **EST, Fes** — University Diploma of Technology in Computer Engineering (2022–2024)
+- 🎓 **ENIAD, Berkane** — Engineering Degree in Artificial Intelligence (final year, 2024–2027)
+- 🎓 **EST, Fes** — University Diploma of Technology in Computer Engineering (2022–2024)
 - 🏅 Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
 - 🏅 Fundamentals of AI Agents — Hugging Face
 - 🏅 Strategy Consulting Job Simulation — BCG / Forage
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -119,14 +138,14 @@
 
 ---
 
-## 📄 My Resume
+<div align="center">
 
-📥 [**Download My CV**](CV_rhouli_mohamed_mounim_eng.pdf)
+### Let's connect
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Mounim%20Rhouli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mounim-rhouli-b41808245/)
+[![Email](https://img.shields.io/badge/Email-mohamedmounimrhouli%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedmounimrhouli@gmail.com)
+[![CV](https://img.shields.io/badge/CV-Download%20PDF-2E75B6?style=for-the-badge&logo=readthedocs&logoColor=white)](CV_rhouli_mohamed_mounim_eng.pdf)
 
-## 🔗 Connect with Me
+*Open to AI engineering opportunities — RAG, LLM applications, AI agents and data products.*
 
-📍 Morocco
-📧 **mohamedmounimrhouli@gmail.com**
-🐙 [GitHub](https://github.com/mounimRhouli)
+</div>
