@@ -109,9 +109,9 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mounimRhouli&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mounimRhouli&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mounimRhouli&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mounimRhouli&layout=compact&theme=tokyonight&hide=Jupyter%20Notebook,PHP,SCSS,CSS,HTML,Blade&langs_count=6)
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=mounimRhouli&theme=tokyonight)](https://git.io/streak-stats)
 
